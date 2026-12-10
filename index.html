@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ROSA DEL AI | Agence pour créatrices</title>
+<meta name="description" content="ROSA DEL AI accompagne les créatrices majeures sur les plateformes d’abonnement.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,500&family=Manrope:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--fond:#fff7f8;--texte:#3a0d1f;--rose:#b0124f;--petale:#f6cdd8;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--fond:#240812;--texte:#fdebf0;--rose:#ff7aa8;--petale:#4a1730;color-scheme:dark}}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--fond);color:var(--texte);font:400 1.05rem/1.65 Manrope,system-ui,sans-serif}
+header,section,footer{padding:3.5rem max(1.25rem,calc((100% - 62rem)/2))}
+header{padding-top:1.5rem}
+h1,h2,.marque{font-family:"Bodoni Moda",Georgia,serif;font-weight:500;line-height:1.1}
+.marque{font-size:1.4rem}
+h1{font-size:clamp(2.6rem,8vw,5.5rem);margin:4rem 0 1.5rem;max-width:12ch}
+h2{font-size:2.2rem;margin-bottom:1.5rem}
+p,li{max-width:60ch}
+.bouton{display:inline-block;margin-top:2rem;padding:.9rem 1.6rem;border-radius:99px;background:var(--rose);color:var(--fond);font-weight:700;text-decoration:none}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--rose);outline-offset:3px}
+.petale{background:var(--petale);border-radius:12rem 0 0 0}
+.grille{display:grid;gap:2rem;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr))}
+li{margin-bottom:.8rem}
+details{border-bottom:1px solid var(--petale);padding:1rem 0}
+summary{cursor:pointer;font-weight:700}
+footer{font-size:.9rem}
+</style>
+</head>
+<body>
+<header>
+  <div class="marque">ROSA DEL AI</div>
+  <h1>Votre contenu, vos règles, notre stratégie.</h1>
+  <p>Nous accompagnons les créatrices majeures qui veulent développer leurs revenus sur Fanvue, une plateforme d’abonnement où certains contenus sont réservés aux adultes.</p>
+  <a class="bouton" href="#contact">Demander les détails</a>
+</header>
+
+<section class="petale">
+  <h2>Ce que nous faisons</h2>
+  <div class="grille">
+    <p><strong>Profil.</strong> Création et optimisation de votre page.</p>
+    <p><strong>Promotion.</strong> Plan de contenu et visibilité sur vos réseaux.</p>
+    <p><strong>Suivi.</strong> Statistiques et revenus expliqués clairement.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Nos engagements</h2>
+  <ul>
+    <li>Contrat écrit avec une répartition des revenus connue à l’avance.</li>
+    <li>Aucun frais d’entrée.</li>
+    <li>Vous fixez vos limites et validez ce qui est publié.</li>
+    <li>Vous gardez vos contenus et l’accès à votre compte et à vos paiements.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Questions fréquentes</h2>
+  <details><summary>Qui peut postuler ?</summary><p>Uniquement les personnes majeures (18+), après vérification d’identité.</p></details>
+  <details><summary>Les revenus sont-ils garantis ?</summary><p>Non. Ils dépendent de votre audience, de votre régularité et du marché.</p></details>
+  <details><summary>Puis-je arrêter ?</summary><p>Oui, avec le préavis indiqué dans le contrat.</p></details>
+</section>
+
+<section id="contact" class="petale">
+  <h2>Parlons-en</h2>
+  <p>Écrivez-nous avec votre prénom et le lien de votre profil. N’envoyez aucune photo intime.</p>
+  <a class="bouton" href="mailto:contact@exemple.com?subject=Candidature%20ROSA%20DEL%20AI">Écrire à l’agence</a>
+</section>
+
+<footer>© 2026 ROSA DEL AI. Réservé aux personnes de 18 ans et plus.</footer>
+</body>
+</html>
